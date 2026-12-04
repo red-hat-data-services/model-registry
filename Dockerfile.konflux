@@ -26,6 +26,8 @@ RUN CGO_ENABLED=1 GOOS=linux GOEXPERIMENT=strictfipsruntime go build -tags stric
 FROM registry.redhat.io/ubi9/ubi-minimal-pqc:9.8@sha256:d638f3b49b79575329aacdae2739f954effe2467c12147711e73445c4fc97819
  
 WORKDIR /
+
+COPY manifests/kustomize/options/catalog/default-catalog.yaml /default-catalog.yaml
  
 COPY --from=builder /workspace/model-registry .
  
