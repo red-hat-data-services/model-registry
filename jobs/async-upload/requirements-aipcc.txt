@@ -85,8 +85,8 @@ dnspython==2.9.2 ; sys_platform == 'linux' \
 email-validator==2.3.0 ; sys_platform == 'linux' \
     --hash=sha256:ec0a93fc8a746b083ffe537275b931c77b431f572ab1512e0c82c32d6b0c6d84
     # via pydantic
-filelock==4.2.4 ; sys_platform == 'linux' \
-    --hash=sha256:3d723ed8b277d7f85b3c581d40b5a0a1b168ce93a200899ef2885ab68a39e9f4
+filelock==4.3.0 ; sys_platform == 'linux' \
+    --hash=sha256:d6b07a0c23452bbb0a01049f90cab976fa5dd5446528ab369512dfbcfe66bcf3
     # via huggingface-hub
 frozenlist==1.8.0 ; sys_platform == 'linux' \
     --hash=sha256:0587167d1466b423985fa29ab853c521248684cb316bf7f95ea4a30d541638aa \
@@ -102,7 +102,7 @@ fsspec==2026.9.0 ; sys_platform == 'linux' \
 h11==0.16.0 ; sys_platform == 'linux' \
     --hash=sha256:5909426ffeaf28506962b9a6c1bc923f6a00865dc35f6168dabe9a5d65267ed4
     # via httpcore2
-hf-xet==1.7.0 ; (platform_machine == 'AMD64' and sys_platform == 'linux') or (platform_machine == 'ARM64' and sys_platform == 'linux') or (platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'amd64' and sys_platform == 'linux') or (platform_machine == 'arm64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux') \
+hf-xet==1.7.0 ; (platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64') and sys_platform == 'linux' \
     --hash=sha256:34aa84458ea1603938db899bf34afff6cf332b61338d970c27e6f01b768e0164 \
     --hash=sha256:6068f19615394ff08cceda850bffc3ce531b8ef7f7f0b0bff0a2e43b5c58d8f4 \
     --hash=sha256:85327a4e1d595e16b6a13892cc8596bb672b278666e186b9b9c0ceed87b6267b \
