@@ -85,8 +85,8 @@ dnspython==2.9.2 ; sys_platform == 'linux' \
 email-validator==2.3.0 ; sys_platform == 'linux' \
     --hash=sha256:ec0a93fc8a746b083ffe537275b931c77b431f572ab1512e0c82c32d6b0c6d84
     # via pydantic
-filelock==4.3.0 ; sys_platform == 'linux' \
-    --hash=sha256:d6b07a0c23452bbb0a01049f90cab976fa5dd5446528ab369512dfbcfe66bcf3
+filelock==4.3.1 ; sys_platform == 'linux' \
+    --hash=sha256:f739c59ecd510f3286997b5c6c789ad2e66877b1b391140e8ac9aaaf179d5d70
     # via huggingface-hub
 frozenlist==1.8.0 ; sys_platform == 'linux' \
     --hash=sha256:0587167d1466b423985fa29ab853c521248684cb316bf7f95ea4a30d541638aa \
