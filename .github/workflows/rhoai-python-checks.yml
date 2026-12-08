@@ -58,3 +58,27 @@ jobs:
           PYTHON
       - name: Run unit tests
         run: python -m pytest tests --ignore=tests/integration -q
+
+  hermetic-build-deps:
+    # Konflux prefetches the requirement files sdist-only and builds offline, so every
+    # build backend must be pinned too. Catch gaps here instead of in a long Konflux run.
+    name: Async-upload hermetic build deps
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: jobs/async-upload
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Setup Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.12"
+      - name: Install check dependencies
+        run: python -m pip install "packaging==26.3"
+      - name: Check build dependencies are pinned
+        run: >-
+          python scripts/check_hermetic_build_deps.py
+          --pool requirements.txt requirements-downstream.txt requirements-build.txt
+          --install requirements-downstream.txt
