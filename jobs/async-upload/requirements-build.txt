@@ -6,7 +6,7 @@
 #
 calver==2025.10.20
     # via trove-classifiers
-cython==3.3.0
+cython==3.3.2
     # via pyyaml
 expandvars==1.1.2
     # via
@@ -22,21 +22,25 @@ flit-core==3.12.0
 flit-core==4.2.0
     # via
     #   idna
+    #   installer
     #   packaging
     #   pathspec
     #   wheel
 hatch-fancy-pypi-readme==25.1.0
     # via
     #   attrs
+    #   filelock
     #   httpcore
     #   httpx
     #   pydantic
+    #   python-sbom
 hatch-vcs==0.5.0
     # via
     #   attrs
     #   filelock
     #   fsspec
     #   platformdirs
+    #   python-sbom
     #   urllib3
 hatchling==1.33.0
     # via
@@ -53,12 +57,17 @@ hatchling==1.33.0
     #   puccinialin
     #   pydantic
     #   pygments
+    #   python-sbom
     #   typing-inspection
     #   urllib3
+installer==1.1.0
+    # via python-sbom
 maturin==1.16.0
     # via
     #   hf-xet
     #   pydantic-core
+packageurl-python==0.17.6
+    # via python-sbom
 packaging==26.3 ; python_version >= "3.11" and python_version < "4.0"
     # via
     #   hatchling
@@ -82,9 +91,11 @@ poetry-core==2.5.0
     #   pkgconfig
     #   rich
     #   tomlkit
+python-sbom==0.5.0
+    # via filelock
 semantic-version==2.10.0
     # via setuptools-rust
-setuptools-rust==1.13.0
+setuptools-rust==1.14.0
     # via maturin
 setuptools-scm==10.3.4
     # via
@@ -99,7 +110,7 @@ setuptools-scm==10.3.4
     #   urllib3
 setuptools-scm==7.1.0
     # via python-dateutil
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via hatchling
 trove-classifiers==2026.9.21.13
     # via hatchling
@@ -114,6 +125,9 @@ wheel==0.48.0
     #   olot
     #   python-dateutil
     #   shellingham
+    #   zipremove
+zipremove==0.10.0
+    # via python-sbom
 
 # The following packages are considered to be unsafe in a requirements file:
 setuptools==84.0.0
@@ -144,3 +158,4 @@ setuptools==84.2.1
     #   trove-classifiers
     #   vcs-versioning
     #   yarl
+    #   zipremove
