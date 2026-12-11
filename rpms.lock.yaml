@@ -88,13 +88,13 @@ arches:
     name: glibc-devel
     evr: 2.34-290.el9_9.2
     sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.32.1.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 2785969
-    checksum: sha256:08bcf31523965ef6a668d3201a98c9df46628581df11966866248e584576ed80
+    size: 2789461
+    checksum: sha256:bf09e5eb9770721a520cb586a4dc03018c1bcded8df8b8ec5ea1db8f41d1e6c6
     name: kernel-headers
-    evr: 5.14.0-741.32.1.el9_9
-    sourcerpm: kernel-5.14.0-741.32.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 411765
@@ -1416,13 +1416,13 @@ arches:
     name: glibc-headers
     evr: 2.34-290.el9_9.2
     sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.32.1.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.33.1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 2825229
-    checksum: sha256:9fe787c903af1e8ecb932c1cff67c16c786b53fcb7618164935e927f73aa651d
+    size: 2828717
+    checksum: sha256:e526c0ab0dee3bb2a2ce66efcab9191121a943e43ea10a4fe0407ba0a7f32ce1
     name: kernel-headers
-    evr: 5.14.0-741.32.1.el9_9
-    sourcerpm: kernel-5.14.0-741.32.1.el9_9.src.rpm
+    evr: 5.14.0-741.33.1.el9_9
+    sourcerpm: kernel-5.14.0-741.33.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/l/libmpc-1.2.1-4.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 66075
