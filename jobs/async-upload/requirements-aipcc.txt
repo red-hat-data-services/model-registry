@@ -24,7 +24,7 @@ annotated-types==0.7.0 \
     # via pydantic
 anyio==4.14.2 \
     --hash=sha256:910fa689d2615586a8c10cd10caaa20a6613e5eda16c3844eeb2b0886d37c8d3
-    # via httpx
+    # via httpx2
 asn1crypto==1.5.1 \
     --hash=sha256:c8f95670e4a438e36e7853d2d281f6f3b9ef16e69d0da178f9ce400151090eea
     # via rh-model-signing
@@ -40,20 +40,18 @@ blake3==1.0.9 \
     --hash=sha256:9a908ccb5ce326eb2eaf69eb6073570c6500298b5124d98156c6cb0ebfdb119f \
     --hash=sha256:ece28b0c889031dd8de473fd74d1157ef795f5d2509cf666b37826aeb1e171f0
     # via rh-model-signing
-boto3==1.43.50 \
-    --hash=sha256:00c080260af44da1faaed39ed97e3d37762e9414426eed89cc9137e7e8ae96a9
+boto3==1.43.122 \
+    --hash=sha256:6b7c23b6239f25cb36763567eccbe5d764ce9492da8abc3fea70b2a86401349a
     # via model-registry
 botocore==1.43.122 \
     --hash=sha256:c93126155826c2942b1ba2a482423cc70e79a987ad9607a1bf2d9a5348e83759
     # via
     #   boto3
     #   s3transfer
-certifi==2026.10.23 \
-    --hash=sha256:4654ed7e29e14f0a35d465a7a79e901f5f145dee3ec9b7703129a0f79aec3202
+certifi==2026.11.20 \
+    --hash=sha256:05af35c31292dc49d5635483e8743a1296cd911500a219750dea90e2e95c91de
     # via
     #   -r requirements-aipcc.in
-    #   httpcore
-    #   httpx
     #   requests
 cffi==2.1.0 ; platform_python_implementation != 'PyPy' \
     --hash=sha256:4cb547fde61ec9e28fc046ea5b67c831179be045edd0cdec97e01897ba441d0d \
@@ -110,26 +108,25 @@ fsspec==2026.6.0 \
     # via huggingface-hub
 h11==0.16.0 \
     --hash=sha256:cdf040cf1a6fd5711975544a7931d24e41901fe6dceed7f7effda231389afff3
-    # via httpcore
-hf-xet==1.5.2 \
-    --hash=sha256:0b7172fa11d8bcaf9b5c6233b74ea2afead2ac2f06daf6dc6fc9997d6f7811d2 \
-    --hash=sha256:547bf863d0d837702295719ddc13cf1f5f8a7e30c1921d937ce5696148c546ad \
-    --hash=sha256:7a31f51b7d81506ad4c7b8b915fc83d241c10292c56987d322274ef3a7fa0abb \
-    --hash=sha256:87162129170863c936dfc8abb220797e5d418e3a9bba83d53a2eb3fd02a415d3
+    # via httpcore2
+hf-xet==1.8.0 \
+    --hash=sha256:33130706871f39eace0fc3a66845e9bfb64ecbe1257388d7d3c0c23c9df2a748 \
+    --hash=sha256:3b451c4d63e4b870b73ab902bb70e023cd9ac9b02d866235678d418d19ff70cf \
+    --hash=sha256:62643577bfa8fb3118809ad08eb14b63286f62613b29e7d2b2aada0b01342346 \
+    --hash=sha256:ab8a5039b7179b3995c06683e79debe8e69cf584cd8b0e0241c37533c2c1da15
     # via
     #   -r requirements-aipcc.in
     #   huggingface-hub
-httpcore==1.0.9 \
-    --hash=sha256:fc0ea63671089523efc6fe94ec49d0b10c9660460cbca6172fc972c1c5f9c0ac
-    # via httpx
-httpx==0.28.1 \
-    --hash=sha256:40b3fef8650d88ced417b05b236427596a6da9117b0f64ef5b0a5d548d20addb
-    # via huggingface-hub
-huggingface-hub==1.32.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x' \
-    --hash=sha256:efa63633d7234e7df67ac5d3dbd36f61672e09cf476322340ecb78fbe5f0c40e
-    # via -r requirements-aipcc.in
-huggingface-hub==1.33.0 ; platform_machine == 'ppc64le' or platform_machine == 's390x' \
-    --hash=sha256:d6780420c63c5de6b21cdd15f78a232ff8b6bacfa48b962ff60d1164699995ad
+httpcore2==2.7.0 \
+    --hash=sha256:586c0f25ee49a5a78bbe193a347cef7966bc72c51ab1f778dd8fe2e1ce4c0dce
+    # via httpx2
+httpx2==2.7.0 \
+    --hash=sha256:509c40d7ca223de952f6a62574fe103ea082c14617fc1cc0c0cadefd623f4f32
+    # via
+    #   -r requirements-aipcc.in
+    #   huggingface-hub
+huggingface-hub==2.5.0 \
+    --hash=sha256:40da30fc6cb73d9c066fb3b70bb850fe1d9a1cfabc4b26792e0a402d1b17ddb9
     # via -r requirements-aipcc.in
 id==1.6.1 \
     --hash=sha256:3f4a43fb81cb81270c5548354755e6bcde963991315b969a72ca10bbd70f803c
@@ -139,7 +136,7 @@ idna==3.18 \
     # via
     #   anyio
     #   email-validator
-    #   httpx
+    #   httpx2
     #   requests
     #   yarl
 in-toto-attestation==0.9.3 \
@@ -304,6 +301,11 @@ six==1.17.0 \
 tqdm==4.70.1 \
     --hash=sha256:0b9c676e8af1259463177eea91106dccd406c606caf85dc6c3fffe79fc7f5894
     # via huggingface-hub
+truststore==0.10.5 \
+    --hash=sha256:1f0786bd88900763b2f844c1f1ef32e083e992a987b08d6979ee276431d0df34
+    # via
+    #   httpcore2
+    #   httpx2
 tuf==7.0.0 \
     --hash=sha256:9f81db703743f10696f250bfc5a50d5bf5c62b7b2f5b7ba29d6802ee89f99463
     # via sigstore
@@ -313,6 +315,7 @@ typing-extensions==4.16.0 \
     #   aiohttp
     #   aiosignal
     #   anyio
+    #   httpx2
     #   huggingface-hub
     #   model-registry
     #   pydantic
