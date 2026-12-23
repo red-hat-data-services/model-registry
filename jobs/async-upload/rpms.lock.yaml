@@ -25,13 +25,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/crun-1.27-1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/c/crun-1.28-1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 245064
-    checksum: sha256:ee341318d2171cb5475ca806976c87b2ac8c592f883259afeadcc1152dc9ad4d
+    size: 245327
+    checksum: sha256:49c7743c1fc91362c49a7f0bacd04c8e81ca12d0e1f041ef333b06d95bb3af9c
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 62954
@@ -81,13 +81,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/y/yajl-2.1.0-25.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 42219
-    checksum: sha256:a6becc709b5431b18ccebd844278598f01f05bfd57dc1abfaa1680d5b8edc8ac
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms
     size: 8718
@@ -129,12 +122,12 @@ arches:
     checksum: sha256:7f5d87cfbed9ccd8812668575be6fa928c91566ce93f2ce5bd759c70af011363
     name: criu
     evr: 3.19-1.3.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/source/SRPMS/Packages/c/crun-1.27-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_6.src.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-source-rpms
-    size: 901530
-    checksum: sha256:c67bc0ef627591ddc81255fd97d9d47e30d2bf66b60081a877f2efb25af11bfa
+    size: 885077
+    checksum: sha256:7d844792b1a9ce65d5dba687f71f769ccfca80417928d6b1b103c2b2f5bd9609
     name: crun
-    evr: 1.27-1.el9_6
+    evr: 1.28-1.el9_6
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/source/SRPMS/Packages/f/fuse-overlayfs-1.16-1.el9_6.src.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-source-rpms
     size: 127145
@@ -165,12 +158,6 @@ arches:
     checksum: sha256:9c9d8e7e335e2f847e92a3c5f095bc2642df5abc21bb6369c2ff7b11ecf651a7
     name: slirp4netns
     evr: 1.3.3-0.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/source/SRPMS/Packages/y/yajl-2.1.0-25.el9.src.rpm
-    repoid: rhel-9-for-aarch64-appstream-eus-source-rpms
-    size: 101373
-    checksum: sha256:08182ae11608d0ad5d9ef01c558a39489f331fe449f9be6df1a91c5e950163f9
-    name: yajl
-    evr: 2.1.0-25.el9
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/source/SRPMS/Packages/f/fuse3-3.10.2-9.el9.src.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-source-rpms
     size: 799367
@@ -219,13 +206,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/os/Packages/c/crun-1.27-1.el9_6.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/os/Packages/c/crun-1.28-1.el9_6.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-rpms
-    size: 286067
-    checksum: sha256:af18f880d2299bda126fe822d685c2677395419d1dfafebca55dc43362c3f4d2
+    size: 286271
+    checksum: sha256:dc05114f2aec024e28763ddc01542807dca0004d31be54ff8e34fad4fcc0e44b
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-rpms
     size: 68978
@@ -275,13 +262,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/os/Packages/y/yajl-2.1.0-25.el9.ppc64le.rpm
-    repoid: rhel-9-for-ppc64le-appstream-eus-rpms
-    size: 44667
-    checksum: sha256:26fab003ba430cebc0b15182be8f43799af55dbd618bc64fece8aaba7081dcc4
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-baseos-eus-rpms
     size: 8730
@@ -323,12 +303,12 @@ arches:
     checksum: sha256:7f5d87cfbed9ccd8812668575be6fa928c91566ce93f2ce5bd759c70af011363
     name: criu
     evr: 3.19-1.3.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/source/SRPMS/Packages/c/crun-1.27-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_6.src.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-source-rpms
-    size: 901530
-    checksum: sha256:c67bc0ef627591ddc81255fd97d9d47e30d2bf66b60081a877f2efb25af11bfa
+    size: 885077
+    checksum: sha256:7d844792b1a9ce65d5dba687f71f769ccfca80417928d6b1b103c2b2f5bd9609
     name: crun
-    evr: 1.27-1.el9_6
+    evr: 1.28-1.el9_6
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/source/SRPMS/Packages/f/fuse-overlayfs-1.16-1.el9_6.src.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-source-rpms
     size: 127145
@@ -359,12 +339,6 @@ arches:
     checksum: sha256:9c9d8e7e335e2f847e92a3c5f095bc2642df5abc21bb6369c2ff7b11ecf651a7
     name: slirp4netns
     evr: 1.3.3-0.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/appstream/source/SRPMS/Packages/y/yajl-2.1.0-25.el9.src.rpm
-    repoid: rhel-9-for-ppc64le-appstream-eus-source-rpms
-    size: 101373
-    checksum: sha256:08182ae11608d0ad5d9ef01c558a39489f331fe449f9be6df1a91c5e950163f9
-    name: yajl
-    evr: 2.1.0-25.el9
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/ppc64le/baseos/source/SRPMS/Packages/f/fuse3-3.10.2-9.el9.src.rpm
     repoid: rhel-9-for-ppc64le-baseos-eus-source-rpms
     size: 799367
@@ -413,13 +387,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/os/Packages/c/crun-1.27-1.el9_6.s390x.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/os/Packages/c/crun-1.28-1.el9_6.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-eus-rpms
-    size: 242342
-    checksum: sha256:5df44652b604d9d1c430842ab0f04ebe784565ccac1e6063acdc723554617028
+    size: 242895
+    checksum: sha256:d4e833ad5d5246563b02581dba964335be28d1b4ecd8745932bdfd137e8912d3
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-eus-rpms
     size: 63507
@@ -469,13 +443,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/os/Packages/y/yajl-2.1.0-25.el9.s390x.rpm
-    repoid: rhel-9-for-s390x-appstream-eus-rpms
-    size: 41891
-    checksum: sha256:479b9f5c4422e460fa6b3cd8cb076cfec9ee7278e98f2054eeab2eeea546d7e1
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.s390x.rpm
     repoid: rhel-9-for-s390x-baseos-eus-rpms
     size: 8730
@@ -517,12 +484,12 @@ arches:
     checksum: sha256:7f5d87cfbed9ccd8812668575be6fa928c91566ce93f2ce5bd759c70af011363
     name: criu
     evr: 3.19-1.3.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/source/SRPMS/Packages/c/crun-1.27-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_6.src.rpm
     repoid: rhel-9-for-s390x-appstream-eus-source-rpms
-    size: 901530
-    checksum: sha256:c67bc0ef627591ddc81255fd97d9d47e30d2bf66b60081a877f2efb25af11bfa
+    size: 885077
+    checksum: sha256:7d844792b1a9ce65d5dba687f71f769ccfca80417928d6b1b103c2b2f5bd9609
     name: crun
-    evr: 1.27-1.el9_6
+    evr: 1.28-1.el9_6
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/source/SRPMS/Packages/f/fuse-overlayfs-1.16-1.el9_6.src.rpm
     repoid: rhel-9-for-s390x-appstream-eus-source-rpms
     size: 127145
@@ -553,12 +520,6 @@ arches:
     checksum: sha256:9c9d8e7e335e2f847e92a3c5f095bc2642df5abc21bb6369c2ff7b11ecf651a7
     name: slirp4netns
     evr: 1.3.3-0.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/appstream/source/SRPMS/Packages/y/yajl-2.1.0-25.el9.src.rpm
-    repoid: rhel-9-for-s390x-appstream-eus-source-rpms
-    size: 101373
-    checksum: sha256:08182ae11608d0ad5d9ef01c558a39489f331fe449f9be6df1a91c5e950163f9
-    name: yajl
-    evr: 2.1.0-25.el9
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/s390x/baseos/source/SRPMS/Packages/f/fuse3-3.10.2-9.el9.src.rpm
     repoid: rhel-9-for-s390x-baseos-eus-source-rpms
     size: 799367
@@ -607,13 +568,13 @@ arches:
     name: criu-libs
     evr: 3.19-1.3.el9_6
     sourcerpm: criu-3.19-1.3.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/crun-1.27-1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/c/crun-1.28-1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 261140
-    checksum: sha256:2764ddb0593bbf94c10ab8c3cf28d0154115edb8f825539b63d40a28c89737f6
+    size: 261992
+    checksum: sha256:f963a18c2202173620e49c68572189094e68fda496ee7fcdbd4d217784751920
     name: crun
-    evr: 1.27-1.el9_6
-    sourcerpm: crun-1.27-1.el9_6.src.rpm
+    evr: 1.28-1.el9_6
+    sourcerpm: crun-1.28-1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/f/fuse-overlayfs-1.16-1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 66834
@@ -663,13 +624,6 @@ arches:
     name: slirp4netns
     evr: 1.3.3-0.el9_6
     sourcerpm: slirp4netns-1.3.3-0.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/y/yajl-2.1.0-25.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 42487
-    checksum: sha256:f7503f34d5095303db5c57c70c5edb890dab7d0bba5920f3dcc44d7835449555
-    name: yajl
-    evr: 2.1.0-25.el9
-    sourcerpm: yajl-2.1.0-25.el9.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/f/fuse-common-3.10.2-9.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms
     size: 8750
@@ -711,12 +665,12 @@ arches:
     checksum: sha256:7f5d87cfbed9ccd8812668575be6fa928c91566ce93f2ce5bd759c70af011363
     name: criu
     evr: 3.19-1.3.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/source/SRPMS/Packages/c/crun-1.27-1.el9_6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_6.src.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-source-rpms
-    size: 901530
-    checksum: sha256:c67bc0ef627591ddc81255fd97d9d47e30d2bf66b60081a877f2efb25af11bfa
+    size: 885077
+    checksum: sha256:7d844792b1a9ce65d5dba687f71f769ccfca80417928d6b1b103c2b2f5bd9609
     name: crun
-    evr: 1.27-1.el9_6
+    evr: 1.28-1.el9_6
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/source/SRPMS/Packages/f/fuse-overlayfs-1.16-1.el9_6.src.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-source-rpms
     size: 127145
@@ -747,12 +701,6 @@ arches:
     checksum: sha256:9c9d8e7e335e2f847e92a3c5f095bc2642df5abc21bb6369c2ff7b11ecf651a7
     name: slirp4netns
     evr: 1.3.3-0.el9_6
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/source/SRPMS/Packages/y/yajl-2.1.0-25.el9.src.rpm
-    repoid: rhel-9-for-x86_64-appstream-eus-source-rpms
-    size: 101373
-    checksum: sha256:08182ae11608d0ad5d9ef01c558a39489f331fe449f9be6df1a91c5e950163f9
-    name: yajl
-    evr: 2.1.0-25.el9
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/source/SRPMS/Packages/f/fuse3-3.10.2-9.el9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-source-rpms
     size: 799367
