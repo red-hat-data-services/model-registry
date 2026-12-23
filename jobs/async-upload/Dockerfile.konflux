@@ -2,7 +2,7 @@
 #  Asynchronous Model-Sync Job image for Kubeflow Model Registry (https://github.com/kubeflow/model-registry/issues/1108)
 ###############################################################################
 
-FROM registry.access.redhat.com/ubi9/python-312-minimal:9.9@sha256:fab851daa6db1c0738838023d517d1bdc74f3e80976f757d0f100b3e07297264 AS base
+FROM registry.access.redhat.com/ubi9/python-312-minimal:9.9@sha256:3b1420c115a2f9030683f9faf34c360b40ff17222690a0d764c9de4f71064be3 AS base
 
 USER 0
 
