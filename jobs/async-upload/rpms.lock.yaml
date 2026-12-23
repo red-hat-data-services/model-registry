@@ -11,20 +11,20 @@ arches:
     name: containers-common
     evr: 5:5.8-1.el9
     sourcerpm: containers-common-5.8-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/os/Packages/c/criu-3.19-4.el9_8.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/os/Packages/c/criu-3.19-5.el9_8.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 552955
-    checksum: sha256:2f4934b17b8fb4bca5f418f383075c37ab3485f2db4e83d78bee808865e5bbd8
+    size: 560828
+    checksum: sha256:92ed9fbdd66b069a7850a939471b1782675d9df43157f0ada689fe5150b442e7
     name: criu
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/os/Packages/c/criu-libs-3.19-4.el9_8.aarch64.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/os/Packages/c/criu-libs-3.19-5.el9_8.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 36419
-    checksum: sha256:0c636b32a97822573321095b02d113735b93701d9ccbd3f12bd66dc7c0eee807
+    size: 36526
+    checksum: sha256:034962c7bcfbeed8ded1555ff86d71d047fb092ed0cb5c73c66ae7c1b5bf3565
     name: criu-libs
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/os/Packages/c/crun-1.28-1.el9_8.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 251887
@@ -116,12 +116,12 @@ arches:
     checksum: sha256:1618129f9bd64bc73721761717845ddb071a05f6d6124208fedf013fb3c9bf86
     name: containers-common
     evr: 5:5.8-1.el9
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/source/SRPMS/Packages/c/criu-3.19-4.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/source/SRPMS/Packages/c/criu-3.19-5.el9_8.src.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-source-rpms
-    size: 1412074
-    checksum: sha256:0101c5777b555b732bc0e6386cf50fdb47e32442c452ac7a6f3512a382080157
+    size: 1417211
+    checksum: sha256:d6ae0cf2e95e4a6b1d8d28bcaa2a237fbbcdfc4ac7b0ec463a39899df718da24
     name: criu
-    evr: 3.19-4.el9_8
+    evr: 3.19-5.el9_8
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/aarch64/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_8.src.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-source-rpms
     size: 892020
@@ -192,20 +192,20 @@ arches:
     name: containers-common
     evr: 5:5.8-1.el9
     sourcerpm: containers-common-5.8-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/os/Packages/c/criu-3.19-4.el9_8.ppc64le.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/os/Packages/c/criu-3.19-5.el9_8.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-rpms
-    size: 608553
-    checksum: sha256:7f091d686c20f52a1f70a28c9ca7f3aed796202fb2ab4f9af8398d38fe683649
+    size: 609083
+    checksum: sha256:2275cd8adaa30f60fcd50a9a5580c084ba22d2d7e036afa58299905410e0a0fa
     name: criu
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/os/Packages/c/criu-libs-3.19-4.el9_8.ppc64le.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/os/Packages/c/criu-libs-3.19-5.el9_8.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-rpms
-    size: 38994
-    checksum: sha256:84c3af47dc5270662f91eab5b8457c2372186ed7c751ba89ac05771a0f3763c2
+    size: 39106
+    checksum: sha256:b2625d7794af3bf7021a96677811622859ae18e020d27afcf2f2554dda3f1295
     name: criu-libs
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/os/Packages/c/crun-1.28-1.el9_8.ppc64le.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-rpms
     size: 293091
@@ -297,12 +297,12 @@ arches:
     checksum: sha256:1618129f9bd64bc73721761717845ddb071a05f6d6124208fedf013fb3c9bf86
     name: containers-common
     evr: 5:5.8-1.el9
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/source/SRPMS/Packages/c/criu-3.19-4.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/source/SRPMS/Packages/c/criu-3.19-5.el9_8.src.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-source-rpms
-    size: 1412074
-    checksum: sha256:0101c5777b555b732bc0e6386cf50fdb47e32442c452ac7a6f3512a382080157
+    size: 1417211
+    checksum: sha256:d6ae0cf2e95e4a6b1d8d28bcaa2a237fbbcdfc4ac7b0ec463a39899df718da24
     name: criu
-    evr: 3.19-4.el9_8
+    evr: 3.19-5.el9_8
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/ppc64le/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_8.src.rpm
     repoid: rhel-9-for-ppc64le-appstream-eus-source-rpms
     size: 892020
@@ -373,20 +373,20 @@ arches:
     name: containers-common
     evr: 5:5.8-1.el9
     sourcerpm: containers-common-5.8-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/os/Packages/c/criu-3.19-4.el9_8.s390x.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/os/Packages/c/criu-3.19-5.el9_8.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-eus-rpms
-    size: 542784
-    checksum: sha256:c3bacbbbb008a63fd384b79c4575d9200db72175d5042de52f6fae3ae2a6d6e6
+    size: 543281
+    checksum: sha256:e2c9bb78e9bacf751910ccef9458c36c74685cd4496cc37a24870d3c42616586
     name: criu
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/os/Packages/c/criu-libs-3.19-4.el9_8.s390x.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/os/Packages/c/criu-libs-3.19-5.el9_8.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-eus-rpms
-    size: 36524
-    checksum: sha256:442e1b3384e4694977918354a81945528b6f2631fcb819696db9f52fc204ff9d
+    size: 36631
+    checksum: sha256:01dde350fb782048b7d1c5e74eb406c1b01f704b28a49876b8ba39624ca1af20
     name: criu-libs
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/os/Packages/c/crun-1.28-1.el9_8.s390x.rpm
     repoid: rhel-9-for-s390x-appstream-eus-rpms
     size: 249687
@@ -478,12 +478,12 @@ arches:
     checksum: sha256:1618129f9bd64bc73721761717845ddb071a05f6d6124208fedf013fb3c9bf86
     name: containers-common
     evr: 5:5.8-1.el9
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/source/SRPMS/Packages/c/criu-3.19-4.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/source/SRPMS/Packages/c/criu-3.19-5.el9_8.src.rpm
     repoid: rhel-9-for-s390x-appstream-eus-source-rpms
-    size: 1412074
-    checksum: sha256:0101c5777b555b732bc0e6386cf50fdb47e32442c452ac7a6f3512a382080157
+    size: 1417211
+    checksum: sha256:d6ae0cf2e95e4a6b1d8d28bcaa2a237fbbcdfc4ac7b0ec463a39899df718da24
     name: criu
-    evr: 3.19-4.el9_8
+    evr: 3.19-5.el9_8
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/s390x/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_8.src.rpm
     repoid: rhel-9-for-s390x-appstream-eus-source-rpms
     size: 892020
@@ -554,20 +554,20 @@ arches:
     name: containers-common
     evr: 5:5.8-1.el9
     sourcerpm: containers-common-5.8-1.el9.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/os/Packages/c/criu-3.19-4.el9_8.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/os/Packages/c/criu-3.19-5.el9_8.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 575825
-    checksum: sha256:8b5d9ead51b4543ed5368b969ad0764f463a5ab448f552610c44cd8e4cde3acf
+    size: 576476
+    checksum: sha256:dee1bb580dc6dbe6d0b48c7a1dd3dc0ffc7697addbd2ac21750f2640e223bfa1
     name: criu
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/os/Packages/c/criu-libs-3.19-4.el9_8.x86_64.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/os/Packages/c/criu-libs-3.19-5.el9_8.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 37299
-    checksum: sha256:3a9f645c6d495fc465fd65bfe02170e93552567bb45745bc6b8bf1402cd35464
+    size: 37401
+    checksum: sha256:568286b8f2f8024f01f37c639453f185241d9d778c0a48234c8bb78654d9b4c8
     name: criu-libs
-    evr: 3.19-4.el9_8
-    sourcerpm: criu-3.19-4.el9_8.src.rpm
+    evr: 3.19-5.el9_8
+    sourcerpm: criu-3.19-5.el9_8.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/os/Packages/c/crun-1.28-1.el9_8.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 268744
@@ -659,12 +659,12 @@ arches:
     checksum: sha256:1618129f9bd64bc73721761717845ddb071a05f6d6124208fedf013fb3c9bf86
     name: containers-common
     evr: 5:5.8-1.el9
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/source/SRPMS/Packages/c/criu-3.19-4.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/source/SRPMS/Packages/c/criu-3.19-5.el9_8.src.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-source-rpms
-    size: 1412074
-    checksum: sha256:0101c5777b555b732bc0e6386cf50fdb47e32442c452ac7a6f3512a382080157
+    size: 1417211
+    checksum: sha256:d6ae0cf2e95e4a6b1d8d28bcaa2a237fbbcdfc4ac7b0ec463a39899df718da24
     name: criu
-    evr: 3.19-4.el9_8
+    evr: 3.19-5.el9_8
   - url: https://cdn.redhat.com/content/eus/rhel9/9.8/x86_64/appstream/source/SRPMS/Packages/c/crun-1.28-1.el9_8.src.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-source-rpms
     size: 892020
