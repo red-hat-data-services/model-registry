@@ -108,12 +108,14 @@ hf-xet==1.7.0 \
     --hash=sha256:85327a4e1d595e16b6a13892cc8596bb672b278666e186b9b9c0ceed87b6267b \
     --hash=sha256:b375f31c0422c0ad9c3d5c051fcba4c21bdcbf8358901bef5bf85da987170cc5
     # via huggingface-hub
-httpcore2==2.16.0 \
-    --hash=sha256:b6a9375275b711211e0f76ab4e285b939c253410be2fcb653a35af57a73ba77e
+httpcore2==2.18.2 \
+    --hash=sha256:ce8f10e4ea5da5d8ea91af78212f286ceb4cd96e061bb15af0abdfd70c2b244d
     # via httpx2
-httpx2==2.16.0 \
-    --hash=sha256:4120697d7b792a5ae7a06a0a78a2938e7ccfe2ab047e05db4dff24759de81ff6
-    # via huggingface-hub
+httpx2==2.18.2 \
+    --hash=sha256:3128dbce44976be7643b2fcc89317a696e1f164622b98b7dc0123ae3e88419a5
+    # via
+    #   async-upload (pyproject.toml)
+    #   huggingface-hub
 huggingface-hub==2.3.0 \
     --hash=sha256:eb156afdf1b9aea4c3c213ce5a2a303b4989e8d92da9e9ef34d6570ef85522ec
     # via async-upload (pyproject.toml)
